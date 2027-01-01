@@ -1,5 +1,9 @@
 .env
 .env.*
+!.env.example
+MCP/**/jobs/
+MCP/**/workbench_queue/
+*.egg-info/
 *.pem
 *.key
 .codex/
